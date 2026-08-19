@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Signup">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Signin"
+            android:textAlignment="center"
+            android:textSize="25sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginTop="18dp"
+            android:fontFamily="cursive"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter email"
+            android:padding="10dp"
+            android:textSize="25sp"
+            android:id="@+id/email"
+            android:background="@drawable/editshape"
+            android:layout_margin="9dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter username"
+            android:id="@+id/username"
+            android:background="@drawable/editshape"
+            android:textSize="25sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter password"
+            android:id="@+id/pasword"
+            android:background="@drawable/editshape"
+            android:textSize="25sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter phone"
+            android:id="@+id/phone"
+            android:background="@drawable/editshape"
+            android:textSize="25sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Signup"
+            android:textSize="23sp"
+            android:fontFamily="cursive"
+            android:layout_margin="6dp"
+            android:padding="12dp"
+            android:id="@+id/signup"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Signin"
+            android:textColor="@color/id"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:padding="12dp"
+            android:id="@+id/signintxt"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
